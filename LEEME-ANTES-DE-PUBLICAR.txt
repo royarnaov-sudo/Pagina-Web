@@ -1,0 +1,112 @@
+MULTIEVENTOS LIMA — PAQUETE ACTUALIZADO
+======================================
+
+Se conserva el diseño, las páginas, las fotografías, el logotipo y la estructura original.
+
+CAMBIOS APLICADOS
+-----------------
+1. Se corrigió el enlace de WhatsApp provisional que aparecía en sin-resultados.html.
+   Ahora usa el mismo número de contacto que el resto del sitio.
+2. El selector de servicio del formulario ahora exige seleccionar una opción y muestra
+   un texto inicial para evitar que se envíe sin elegir servicio.
+3. Se reforzó enviar.php:
+   - validación de campos y lista permitida de servicios;
+   - límites de longitud;
+   - compatibilidad con servidores PHP que no tengan mbstring;
+   - prevención de inyección de cabeceras;
+   - registro de errores sin exponer detalles técnicos al visitante.
+4. Se mantiene como destinatario el Gmail que ya estaba configurado en el archivo
+   original del proyecto.
+5. Se verificaron las referencias locales a páginas, imágenes, CSS y JavaScript:
+   no se detectaron rutas locales rotas en esta comprobación.
+
+IMPORTANTE SOBRE EL CORREO
+--------------------------
+El proyecto recibido utiliza PHP mail() para enviar al Gmail de destino. Esto NO es
+una conexión SMTP autenticada de Gmail. La entrega depende de que el hosting permita
+el envío de correo y autorice el remitente no-reply@multieventoslima.com.
+
+Antes de publicar:
+- Confirma que el Gmail de destino que ya aparece en enviar.php sea el correcto.
+- Consulta al hosting si mail() está habilitado. Para mayor fiabilidad, se recomienda
+  configurar SMTP con PHPMailer y una contraseña de aplicación de Google.
+- Nunca coloques tu contraseña personal ni una contraseña de aplicación dentro de
+  archivos públicos o del repositorio.
+
+PUBLICACIÓN
+-----------
+1. Descomprime el ZIP.
+2. Sube el contenido de la carpeta "MULTIEVENTOS_LIMA_ACTUALIZADA" al directorio
+   público de tu hosting (normalmente public_html).
+3. Asegúrate de que el hosting tenga PHP habilitado.
+4. Prueba todas las páginas y envía una cotización de prueba desde contacto.html.
+5. Comprueba que llegue al Gmail de destino y que el visitante llegue a gracias.html.
+
+Este paquete está preparado para pruebas y publicación, pero el envío real del correo
+debe probarse en el hosting. No se puede verificar desde un entorno local.
+
+NUEVO: ICONO FLOTANTE DE INSTAGRAM
+----------------------------------
+Se añadió el botón flotante de Instagram encima del botón de WhatsApp en todas las
+páginas. Por ahora abre la página general de Instagram:
+https://www.instagram.com/davisarnao/
+
+El botón ya está conectado al perfil que confirmaste: @davisarnao.
+
+
+CORRECCIÓN NUEVA: BARRA HORIZONTAL
+---------------------------------
+Se añadió overflow-x: clip en html y body para evitar la barra horizontal inferior
+causada por contenido que sobresale del ancho de la ventana. Los carruseles internos
+que tienen su propio desplazamiento horizontal conservan su funcionamiento.
+
+CAMBIO DE IMAGEN EN SLIDER TVS Y TOTEM LED
+-----------------------------------------
+La imagen del cuarto slide (TVS Y TOTEM LED) fue reemplazada por la foto nueva
+proporcionada por el usuario. Para mantener la foto vertical completa dentro del
+slider horizontal, se creó una composición panorámica con fondo suavizado y la
+foto completa centrada. Se actualizó también el texto alternativo de la imagen.
+
+AJUSTE FINAL DEL SLIDER TVS Y TOTEM LED
+--------------------------------------
+La imagen nueva del slider se reemplazó por una composición panorámica de 1920 x 627
+px, con la misma dimensión y proporción exacta que las demás imágenes del slider.
+No se usa el fondo borroso ni la imagen vertical centrada. La foto se adapta como
+imagen horizontal de slider.
+
+CAMBIO DE IMAGEN SLIDER STREAMING
+-------------------------------
+Se reemplazó la imagen del slide STREAMING por la fotografía proporcionada. La imagen se ajustó a 1920 x 627 píxeles (misma proporción y dimensiones del slider) mediante recorte panorámico, priorizando la laptop de control, monitor y equipos de producción.
+
+
+CORRECCION FINAL DEL SLIDER STREAMING
+-----------------------------------
+La imagen panoramica de streaming se ajusto a 1920 x 627 px, exactamente igual
+a las otras imágenes del slider. Se reemplaza la imagen streaming.jpg.
+
+CAMBIO EN SERVICIOS DESTACADOS
+-------------------------------
+- Se eliminaron los dos botones circulares/flechas rojas laterales.
+- El carrusel de tarjetas de servicios ahora avanza automáticamente cada 1 segundo.
+- Se pausa mientras el visitante pasa el mouse, toca, arrastra o interactúa con las tarjetas.
+- Al terminar la lista, vuelve al inicio.
+
+ACTUALIZACIÓN SERVICIOS DESTACADOS (MISMO EFECTO QUE MARCAS)
+-----------------------------------------------------------
+El carrusel Servicios Destacados ahora usa el mismo tipo de animación continua
+que “Marcas que confían en nosotros”: movimiento lineal, loop infinito y 16 s
+por ciclo. Se duplican las tarjetas para evitar saltos al reiniciar. Al pasar
+el cursor por el carrusel, la animación se pausa.
+
+
+ORGANIZACION DE LA GALERIA POR CATEGORIAS
+Las fotografias estan separadas dentro de imagenes/galeria/ en estas siete carpetas:
+- RENTAL DE EQUIPOS AUDIOVISUALES: 2 imagenes
+- PANTALLAS LEDS: 5 imagenes
+- PROYECTORES: 6 imagenes
+- TVS Y TOTEM LED: 11 imagenes
+- STREAMING: 7 imagenes
+- CABINAS DE TRADUCCIÓN: 6 imagenes
+- AUDIO E ILUMINACIÓN: 14 imagenes
+La captura de pantalla 31.webp se retiro porque no era una fotografia de un servicio.
+Las rutas de galeria.html y js/javascript.js fueron actualizadas para que la galeria y el visor ampliado sigan funcionando.

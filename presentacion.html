@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentación | Multieventos Lima</title>
+  <meta name="author" content="MULTIEVENTOSLIMA">
+  <meta name="description" content="Conoce la presentación y experiencia de Multieventos Lima en servicios audiovisuales y producción de eventos.">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="imagenes/favicon/favicon-32.png" type="image/png">
+  <link rel="icon" type="image/png" sizes="32x32" href="imagenes/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="imagenes/favicon/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="imagenes/favicon/apple-touch-icon.png">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="site-container top-bar-content">
+
+    <div class="top-item">
+      <i class="bi bi-geo-alt"></i>
+      Chorrillos, Lima – Perú
+    </div>
+
+    <span class="top-divider"></span>
+
+    <div class="top-item">
+      <i class="bi bi-envelope"></i>
+      <a href="mailto:multieventoslima@gmail.com">
+        multieventoslima@gmail.com
+      </a>
+    </div>
+
+    <span class="top-divider"></span>
+
+    <div class="top-item">
+      <i class="bi bi-whatsapp"></i>
+      <a href="https://wa.me/51947158781" target="_blank">
+        WhatsApp
+      </a>
+    </div>
+
+    <span class="top-divider"></span>
+
+    <div class="top-item social">
+      <span class="social-unavailable"><i class="bi bi-facebook"></i> Facebook</span>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="site-container">
+    <div class="row align-items-center gx-4 gy-0">
+
+      <!-- LOGO -->
+      <div class="col-12 col-md-3 logo ps-0">
+        <a href="index.html">
+          <img src="logo-multieventos.png" alt="Logotipo de Multieventos Lima" class="img-fluid d-block">
+        </a>
+      </div>
+
+      <!-- BUSCADOR + WHATSAPP (MOBILE) -->
+      <div class="col-12 col-md d-flex justify-content-center">
+        <div class="d-flex align-items-center gap-2">
+
+          <!-- BUSCADOR -->
+          <form id="searchBox" class="input-group search-box" style="max-width: 270px;">
+            
+            <input id="searchInput" type="text" class="form-control search-input search-38" placeholder="Buscar...">
+
+            <div id="searchResults" class="search-results"></div>
+
+            <button id="searchToggle" type="button" class="btn d-flex align-items-center justify-content-center search-btn search-38">
+              <i class="bi bi-search"></i>
+            </button>
+
+          </form>
+
+          <!-- WHATSAPP MOBILE -->
+          <div class="search-38 whatsapp-mobile d-md-none">
+            <a href="https://wa.me/51947158781" class="btn d-flex align-items-center justify-content-center w-100 text-success">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- WHATSAPP + TELÉFONO (DESKTOP) -->
+      <div class="col-12 col-md-auto d-none d-md-block px-0 ms-auto">
+        <div class="d-flex justify-content-end align-items-center gap-2 text-end">
+
+          <a href="https://wa.me/51947158781" class="text-success fs-1 whatsapp-icon">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+
+          <div class="phone-wrapper text-start">
+            <span class="phone-label">Atención inmediata</span>
+            <a href="https://wa.me/51947158781" class="phone-number text-decoration-none">+51 947 158 781</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</header>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-custom">
+  <div class="container-fluid site-container d-flex align-items-center">
+
+    <!-- BOTÓN MOBILE -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENÚ -->
+    <div id="menuPrincipal" class="collapse navbar-collapse justify-content-lg-center">
+      <ul class="navbar-nav">
+        
+        <!-- INICIO -->
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">INICIO</a>
+        </li>
+        
+        <!-- NOSOTROS -->
+        <li class="nav-item dropdown">
+
+          <div class="dropdown-header-row">
+            <a class="nav-link" href="nosotros.html">NOSOTROS</a>
+            
+            <button class="dropdown-arrow" type="button" aria-label="Abrir submenú">
+            <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="presentacion.html">PRESENTACIÓN</a></li>
+            <li><a class="dropdown-item" href="vision-mision.html">VISIÓN Y MISIÓN</a></li>
+          </ul>
+
+        </li>
+
+        <!-- SERVICIOS -->
+        <li class="nav-item dropdown">
+
+          <div class="dropdown-header-row">
+            <a class="nav-link" href="servicios.html">SERVICIOS</a>
+
+            <button class="dropdown-arrow" type="button" aria-label="Abrir submenú">
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="rental-de-equipos-audiovisuales.html">RENTAL DE EQUIPOS AUDIOVISUALES</a></li>
+            <li><a class="dropdown-item" href="pantallas-leds.html">PANTALLAS LEDS</a></li>
+            <li><a class="dropdown-item" href="proyectores.html">PROYECTORES</a></li>
+            <li><a class="dropdown-item" href="tvs.html">TVs y Totem Led</a></li>
+            <li><a class="dropdown-item" href="streaming.html">STREAMING</a></li>
+            <li><a class="dropdown-item" href="cabinas-de-traduccion.html">CABINAS DE TRADUCCIÓN</a></li>
+            <li><a class="dropdown-item" href="audio-e-iluminacion.html">AUDIO E ILUMINACIÓN</a></li>
+          </ul>
+
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="galeria.html">GALERÍA</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">CONTACTO</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= BREADCRUMB ================= -->
+<div class="breadcrumb-wrapper">
+  <div class="site-container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+
+        <li class="breadcrumb-item">
+          <a href="index.html" class="d-flex align-items-center gap-1">
+            <i class="bi bi-house-fill"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+
+        <li class="breadcrumb-item">
+          <a href="nosotros.html">Nosotros</a>
+        </li>
+
+        <li class="breadcrumb-item active" aria-current="page">
+          Presentación
+        </li>
+
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- ================= PRESENTACIÓN ================= -->
+<section class="py-5 bg-light">
+  <div class="site-container">
+
+  <!-- TÍTULO -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase" style="color:#a32e2e;">
+        Presentacion
+      </h2>
+      <div style="width:80px;height:4px;background:#a32e2e;margin:10px auto 0;"></div>
+    </div>
+
+  <div class="row align-items-start g-4">
+
+<!-- IMAGEN -->
+  <div class="col-12 col-md-5">
+  <div class="presentacion-img-wrapper">
+    <img src="imagenes/nosotros/presentacion.jpg"
+         alt="MULTIEVENTOS LIMA"
+         class="presentacion-img rounded-4">
+  </div>
+  </div>
+
+<!-- CONTENIDO -->
+<div class="col-12 col-md-7">
+
+<p class="presentacion-text">
+Bienvenido a nuestra página web <strong>MULTIEVENTOS LIMA</strong>, somos una empresa dedicada al rubro del sonido y a brindar servicios y soluciones para el desarrollo de su evento, contando con equipos de última generación en el campo informático, proyección, audio y video.
+</p>
+
+<p class="presentacion-text">
+Hemos ido evolucionando constantemente, manteniendo siempre la misma calidad de servicio para nuestros clientes. Contamos con un equipo altamente calificado y un conjunto de equipos de última generación con los cuales trabajamos para cumplir cualquiera de sus expectativas.
+</p>
+
+<p class="presentacion-text">
+Tenemos varios años en el mercado dentro del campo audiovisual e informático, llegando a trabajar en diversos eventos y con diferentes empresas del sector privado, ofreciendo servicios audiovisuales y alquiler de equipos informáticos.
+</p>
+
+<p class="presentacion-text">
+La experiencia que tenemos en el alquiler de equipos audiovisuales nos permite ofrecer un servicio de calidad y diferenciado para todo tipo de evento. De igual manera, nuestro servicio de alquiler de notebooks y computadoras ofrece equipos de última generación para atender las necesidades específicas de cada evento.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer py-5">
+  <div class="site-container">
+
+    <div class="row gy-4 align-items-start">
+
+      <div class="col-12 col-md-3">
+        <img src="logo-multieventos-pie.png" alt="MULTIEVENTOSLIMA" class="footer-logo">
+
+        <p class="texto-presentacion">
+        Especialistas en alquiler de equipos audiovisuales para todo tipo de eventos.
+        Calidad, puntualidad y asesoría personalizada.
+        </p>
+      </div>
+
+      <div class="col-12 col-md-3">
+        <h5 class="fw-bold">Horario de atención</h5>
+        <ul class="footer-hours">
+          <li>
+            <i class="bi bi-clock"></i>
+            <div>
+              <strong>Lunes a Domingos</strong><br>
+              <span class="footer-hours-note">Atención con previa coordinación</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-3">
+        <h5 class="fw-bold">Servicios</h5>
+        <ul class="list-unstyled">
+          <li><a href="rental-de-equipos-audiovisuales.html" class="footer-link">Rental de Equipos Audiovisuales</a></li>
+          <li><a href="pantallas-leds.html" class="footer-link">Pantallas Leds</a></li>
+          <li><a href="proyectores.html" class="footer-link">Proyectores</a></li>
+          <li><a href="tvs.html" class="footer-link">TVs y Totem Led</a></li>
+          <li><a href="streaming.html" class="footer-link">Streaming</a></li>
+          <li><a href="cabinas-de-traduccion.html" class="footer-link">Cabinas de Traducción</a></li>
+          <li><a href="audio-e-iluminacion.html" class="footer-link">Audio e Iluminación</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-3">
+        <h5 class="fw-bold">Contacto</h5>
+        <p><i class="bi bi-geo-alt me-2"></i>Chorrillos, Lima – Perú</p>
+        <p><i class="bi bi-whatsapp me-2"></i>
+          <a href="https://wa.me/51947158781" class="footer-link">+51 947 158 781</a>
+        </p>
+
+        <p class="footer-contact-item mb-2"><i class="bi bi-envelope mt-1"></i>
+          <a href="mailto:multieventoslima@gmail.com" class="footer-link footer-email">multieventoslima@gmail.com</a>
+        </p>
+
+        <div class="footer-social d-flex gap-3 mt-2">
+          <span class="social-icon-unavailable" aria-hidden="true"><i class="bi bi-facebook"></i></span>
+          <span class="social-icon-unavailable" aria-hidden="true"><i class="bi bi-instagram"></i></span>
+          <span class="social-icon-unavailable" aria-hidden="true"><i class="bi bi-youtube"></i></span>
+          <span class="social-icon-unavailable" aria-hidden="true"><i class="bi bi-tiktok"></i></span>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-4">
+
+    <!-- COPYRIGHT -->
+    <div class="text-center">
+      <small>© <span id="year"></span> MULTIEVENTOSLIMA. Todos los derechos reservados.</small>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Animaciones -->
+<script src="js/javascript.js"></script>
+
+
+</body>
+</html>

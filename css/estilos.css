@@ -1,0 +1,1142 @@
+/* =====================================================
+   VARIABLES
+===================================================== */
+:root {
+  --primary: #a32e2e;
+  --hover-bg: rgba(255,255,255,.15);
+  --hero-font: 'Poppins', sans-serif;
+}
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+.top-bar{
+padding:8px 0;
+font-size:14px;
+border-bottom:1px solid #eee;
+font-family: 'Poppins', sans-serif;
+}
+
+.top-bar-content{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:18px;
+flex-wrap:wrap;
+text-align:center;
+}
+
+/* ITEMS */
+
+.top-item{
+display:flex;
+align-items:center;
+gap:6px;
+color:#333;
+font-weight:500;
+}
+
+.top-item a{
+text-decoration:none;
+color:#333;
+transition:color .25s ease;
+}
+
+.top-item a:hover{
+color:var(--primary);
+}
+
+.top-item i{
+color:var(--primary);
+font-size:15px;
+}
+
+/* SEPARADOR */
+
+.top-divider{
+width:1px;
+height:18px;
+background:#d6d6d6;
+display:inline-block;
+}
+
+/* REDES */
+
+.social a{
+font-size:14px;
+display:flex;
+align-items:center;
+gap:6px;
+font-family: 'Poppins', sans-serif;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+.top-bar-content{
+gap:12px;
+font-size:13px;
+}
+
+.top-divider{
+display:none;
+}
+
+}
+
+/* LOGO CENTRADO EN MOBILE */
+@media (max-width: 767px) {
+   /* LOGO */
+  .logo {
+    display: flex;
+    justify-content: center;
+    padding-left: 0 !important;
+    margin-bottom: 18px;
+  }
+
+  .logo a {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .logo img {
+    margin: 0 auto;
+    max-width: 280px;
+  }
+
+  /* SLIDER */
+  #sliderPrincipal .carousel-item {
+    height: 38vh;       /* 👈 mucho más equilibrado */
+    min-height: 200px;
+    max-height: 280px;
+  }
+
+  .carousel-caption {
+    bottom: 10px;
+    padding: 0 10px;
+  }
+
+  .carousel-caption h5 {
+    font-size: 1.1rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.85rem;
+    line-height: 1.3;
+  }
+
+}
+
+/* =====================================
+   SLIDER RESPONSIVE (FUNCIONAL)
+===================================== */
+
+/* Desktop */
+#sliderPrincipal .carousel-item {
+  height: 420px;
+}
+
+#sliderPrincipal .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* =====================================================
+   RESET / BASE
+===================================================== */
+.btn,
+.btn:focus,
+.btn:active,
+.search-btn,
+.search-btn:focus,
+.search-btn:active,
+.search-btn:focus-visible,
+.form-control,
+.form-control:focus,
+.search-input,
+.navbar-toggler,
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler:focus-visible {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+
+.site-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+header { padding: 20px 0; }
+header .row { margin-left: 0; margin-right: 0; }
+
+header .logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+header .logo img {
+  max-height: 60px;
+  object-fit: contain;
+}
+
+/* =====================================================
+   BUSCADOR
+===================================================== */
+.search-38 { height: 38px; }
+
+.input-group {
+  border: 1px solid silver;
+  border-radius: 8px;
+}
+
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+  z-index: 999;
+  display: none;
+  overflow: hidden;
+}
+
+.search-results a {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+}
+
+.search-results a:hover {
+  background: #f5f5f5;
+  color: var(--primary);
+}
+
+.search-results .no-results {
+  padding: 12px 14px;
+  color: #777;
+  font-size: .9rem;
+  text-align: center;
+  font-style: italic;
+}
+
+/* =====================================================
+   TELÉFONO / WHATSAPP
+===================================================== */
+.phone-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.phone-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0d3b66;
+  white-space: nowrap;
+}
+
+.phone-label {
+  font-size: .9rem;
+  font-weight: 600;
+  color: #28a745;
+  text-transform: uppercase;
+  animation: pulseText 1.5s infinite;
+}
+
+@keyframes pulseText { 50% { opacity: .6; } }
+
+.whatsapp-mobile {
+  width: 38px;
+  border: 1px solid silver;
+  border-radius: 6px;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+.navbar-custom { background-color: var(--primary); }
+
+.navbar-custom .nav-link,
+.navbar-custom .dropdown-item {
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 6px 16px;
+}
+
+.navbar-custom .nav-item { margin: 0 8px; }
+.navbar-custom .nav-item:hover {
+  background-color: var(--hover-bg);
+  border-radius: 6px;
+}
+
+.navbar-toggler-icon { filter: invert(1); }
+
+.dropdown-arrow {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  padding: 0 6px;
+  margin-left: -10px;
+  display: flex;
+  align-items: center;
+}
+
+.dropdown-arrow i {
+  font-size: .82rem;
+  transition: transform .3s ease;
+}
+
+.dropdown-arrow.active i { transform: rotate(180deg); }
+
+.dropdown-menu {
+  background-color: var(--primary);
+  border: none;
+}
+
+.dropdown-item:hover { background-color: var(--hover-bg); }
+
+.dropdown-header-row {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 991px) {
+  .dropdown-header-row { gap: 4px; }
+  .dropdown-arrow { margin-left: -18px; padding: 0 4px; }
+}
+
+@media (min-width: 992px) {
+  .nav-item.dropdown:hover > .dropdown-menu { display: block; margin-top: 0; }
+  .nav-item.dropdown .dropdown-menu { display: none; }
+
+  .texto-presentacion {
+    max-width: 720px;   /* 👈 controla el ancho del texto */
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* =====================================================
+   BREADCRUMB
+===================================================== */
+.breadcrumb-wrapper {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 10px 0;
+}
+
+.breadcrumb {
+  background: transparent;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb-item.active { color: #6c757d; }
+
+@media (max-width: 767.98px) {
+  section .site-container,
+  .breadcrumb-wrapper .site-container, .footer .site-container{
+    padding-left: 15px;
+    padding-right: 15px; 
+  }
+}
+
+/* =====================================================
+   SLIDER PRINCIPAL
+===================================================== */
+.carousel-caption * { text-shadow: 2px 2px 6px rgba(0,0,0,.7); }
+.carousel-caption { max-width: 90%; margin: 0 auto; }
+.carousel-caption h5 { font-size: 2rem; font-weight: 700; }
+.carousel-caption p { font-size: 1.05rem; line-height: 1.5; font-family: var(--hero-font); }
+
+/* =====================================================
+   ANIMACIÓN BENEFICIOS
+===================================================== */
+
+.beneficio-anim {
+  opacity: 0;
+  transform: translateY(35px) scale(.96);
+  transition: all .8s cubic-bezier(.25,.8,.25,1);
+}
+
+.beneficio-anim.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover sutil */
+.beneficio-anim .card {
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.beneficio-anim:hover .card {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0,0,0,.25);
+}
+
+/* Íconos vivos */
+.beneficio-anim i {
+  transition: transform .4s ease, color .4s ease;
+}
+
+.beneficio-anim:hover i {
+  transform: scale(1.15);
+  color: var(--primary);
+}
+
+/* =====================================================
+   SERVICIOS (DEPURADO)
+===================================================== */
+.services-section { padding: 60px 0; }
+
+.service-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  transition: .35s ease;
+}
+
+.service-img { width: 100%; object-fit: cover; border-radius: 12px; }
+.service-title { font-weight: 700; color: #0d3b66; text-transform: uppercase; }
+.service-text { font-size: 14px; color: #555; line-height: 1.6; }
+
+/* Destacados */
+.services-scroll { display: grid; grid-auto-flow: column; grid-auto-columns: 300px; gap: 2rem; overflow-x: auto; padding: 10px 0; }
+.services-scroll::-webkit-scrollbar { display: none; }
+.service-item { width: 300px; }
+.services-scroll .service-img { height: 180px; }
+.services-scroll .card-body { padding: 16px; display: flex; flex-direction: column; text-align: center; }
+.services-scroll .service-title { font-size: 15px; margin-bottom: 6px; }
+.services-scroll .service-text { margin-bottom: 8px; }
+.service-item:hover img { transform: scale(1.12); }
+.service-item:hover .service-card { box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+
+/* Página servicios */
+.services-section .service-card { padding: 22px; height: 100%; display: flex; flex-direction: column; text-align: center; }
+.services-section .service-img { height: 200px; margin-bottom: 16px; }
+.services-section .service-title { font-size: 16px; margin-bottom: 10px; }
+.services-section .service-text { flex-grow: 1; margin-bottom: 18px; }
+.services-section .btn-servicio-outline { align-self: center; }
+
+/* =====================================================
+   BOTONES SERVICIOS
+===================================================== */
+.btn-servicio {
+  background-color: #0d3b66;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  transition: all .3s ease;
+}
+
+.btn-servicio:hover {
+  background-color: #092a4a;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,.25);
+}
+
+.btn-servicio-outline {
+  background-color: var(--primary) !important;
+  color: #fff !important;
+  border: none !important;
+  font-weight: 600;
+  padding: 8px 26px;
+  border-radius: 25px;
+  text-transform: uppercase;
+  transition: all .3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+}
+
+/* Hover */
+.btn-servicio-outline:hover {
+  background-color: #7e1f1f !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,.25);
+}
+
+
+/* Flechas base */
+.scroll-arrow {
+  position: absolute;
+  top: 60%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25);
+  transition: all .25s ease;
+}
+
+/* Ícono */
+.scroll-arrow i {
+  font-size: 1.3rem;
+}
+
+/* Hover */
+.scroll-arrow:hover {
+  background: #7e1f1f;
+  transform: translateY(-50%) scale(1.08);
+}
+
+/* Posiciones */
+.scroll-left {
+  left: -56px;
+}
+
+.scroll-right {
+  right: -56px;
+}
+
+/* Mobile: flechas más pequeñas y dentro */
+@media (max-width: 768px) {
+  .scroll-arrow {
+    width: 38px;
+    height: 38px;
+  }
+
+  .scroll-left {
+    left: 5px;
+  }
+
+  .scroll-right {
+    right: 5px;
+  }
+
+  .brands-track {
+    gap: 40px;
+    animation-duration: 30s;
+  }
+
+  .brands-track img {
+    height: 45px;
+  }
+  
+   .presentacion-img{
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .vm-card .row{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .vm-card .col-4,
+  .vm-card .col-8{
+    width:100%;
+  }
+
+  .vm-img-side{
+    height:180px;
+    margin-bottom:12px;
+  }
+
+}
+
+/* Botón Ver más más angosto en Servicios Destacados */
+.services-scroll .btn-servicio {
+  padding: 5px 20px;      /* menos ancho */
+  font-size: 12px;        /* un poco más compacto */
+  width: auto;
+  align-self: center;     /* lo centra sin estirarlo */
+}
+
+/* Animación imagen Servicios Destacados */
+.services-scroll .service-card {
+  overflow: hidden;
+}
+
+.services-scroll .service-img,
+.services-scroll .card-img-top {
+  transition: transform .6s cubic-bezier(.25,.8,.25,1),
+              filter .4s ease;
+  will-change: transform;
+}
+
+/* Hover elegante */
+.services-scroll .service-item:hover .card-img-top {
+  transform: scale(1.15);
+  filter: brightness(.92);
+}
+
+/* Overlay */
+.services-scroll .service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,.01),
+    rgba(0,0,0,.05)
+  );
+  opacity: 0;
+  transition: opacity .45s ease;
+  pointer-events: none;
+}
+
+.services-scroll .service-item:hover .service-card::after {
+  opacity: 1;
+}
+
+/* Imagen Solicita tu cotización */
+.cotizacion-img {
+  max-width: 78%;
+  margin: 0 auto;
+  display: block;
+}
+
+/* =====================================================
+   ANIMACIÓN IMAGEN COTIZACIÓN
+===================================================== */
+
+.cotizacion-anim {
+  opacity: 0;
+  transform: translateY(30px) scale(.97);
+  transition: all .9s cubic-bezier(.25,.8,.25,1);
+}
+
+.cotizacion-anim.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Micro efecto hover (desktop) */
+@media (hover: hover) {
+  .cotizacion-anim:hover {
+    transform: translateY(-6px) scale(1.02);
+  }
+}
+
+/* =====================================================
+   SLIDER MARCAS
+===================================================== */
+
+.brands-slider {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  padding: 15px 0;   /* 👈 espacio arriba y abajo */
+}
+
+.brands-track {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  width: max-content;
+  animation: scroll-brands 16s linear infinite;
+}
+
+.brands-track img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: .75;
+  transition: all .3s ease;
+  padding: 0px 0;     /* 👈 evita que se corte al escalar */
+}
+
+/* Hover */
+.brands-track img:hover {
+  filter: grayscale(0);
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+/* Animación */
+@keyframes scroll-brands {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* =====================================================
+   ANIMACIÓN MAPA - CHORRILLOS
+===================================================== */
+
+.mapa-anim {
+  opacity: 0;
+  transform: translateY(35px) scale(.97);
+  transition: opacity .9s ease, transform .9s ease;
+}
+
+.mapa-anim.show-map {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover sutil (desktop) */
+@media (hover: hover) {
+  .mapa-anim.show-map:hover {
+    transform: translateY(-6px) scale(1.02);
+  }
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.25);
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+.footer { background: #1f1f1f; color: #e0e0e0; }
+.footer, .footer p, .footer li, .footer a { font-family: 'Poppins', sans-serif; font-size: 14px; line-height: 1.6; color: #ccc; }
+.footer h5, .footer h6 { font-weight: 600; color: #fff; }
+.footer-link { color: inherit; text-decoration: none; }
+.footer-link:hover { color: var(--primary); }
+.footer-social a { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #2b2b2b; color: #fff; }
+.footer-social a:hover { background: var(--primary); transform: translateY(-4px); }
+.footer-logo { max-width: 230px; }
+.footer-hours { list-style: none; padding: 0; margin: 0; }
+.footer-hours li { display: flex; gap: 10px; margin-bottom: 8px; }
+.footer-hours strong { color: #fff; }
+
+/* TEXTO FOOTER - CONTROL DE LECTURA */
+.footer .texto-presentacion {
+  max-width: 260px;
+  text-align: left;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 14px;   /* 👈 espacio arriba */
+}
+
+
+/* =====================================================
+   INSTAGRAM FLOTANTE (ENCIMA DE WHATSAPP)
+===================================================== */
+.instagram-float {
+  position: fixed;
+  bottom: 92px;
+  right: 22px;
+  width: 58px;
+  height: 58px;
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.9rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.30);
+  z-index: 1050;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.instagram-float:hover {
+  color: #fff;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 22px rgba(0,0,0,.35);
+}
+.instagram-float:focus-visible,
+.whatsapp-float:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+/* =====================================================
+   WHATSAPP FLOTANTE
+===================================================== */
+.whatsapp-float { position: fixed; bottom: 22px; right: 22px; width: 58px; height: 58px; background: #25D366; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+
+/* =====================================================
+   ICONOS NOSOTROS
+===================================================== */
+.icon-nosotros {
+  font-size: 5rem;   /* 👈 tamaño del ícono */
+  color: var(--primary);
+  display: block;
+  line-height: 1;
+}
+
+/* ===== PRESENTACIÓN ===== */
+
+.presentacion-img{
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+  position: relative;
+  z-index: 1;   /* ⭐ debajo del brillo */
+}
+
+.presentacion-text{
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+/* =====================================================
+   BRILLO IMAGEN PRESENTACIÓN (FUNCIONAL)
+===================================================== */
+
+.presentacion-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* brillo */
+.presentacion-img-wrapper::after {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -70%;
+  width: 35%;
+  height: 300%;
+
+  background: linear-gradient(
+    120deg,
+    transparent 0%,
+    rgba(255,255,255,.15) 40%,
+    rgba(255,255,255,.65) 50%,
+    rgba(255,255,255,.15) 60%,
+    transparent 100%
+  );
+
+  transform: rotate(25deg);
+
+  animation: brilloImagen 4.5s linear infinite;
+
+  pointer-events: none;
+
+  z-index: 2;            /* ⭐ IMPORTANTE */
+}
+
+@keyframes brilloImagen {
+  from {
+    left: -70%;
+  }
+  to {
+    left: 140%;
+  }
+}
+
+/* =====================================================
+   VISION / MISION (ARREGLO LAYOUT)
+===================================================== */
+
+.vm-card{
+  background:#fff;
+  padding:22px;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  height:100%;
+}
+
+/* ⭐ IMPORTANTE */
+.vm-img-side{
+  width:100%;
+  height:140px;
+  object-fit:cover;
+  border-radius:10px;
+  display:block;
+}
+
+/* Texto */
+.vm-title{
+  font-weight:700;
+  color:#0d3b66;
+  margin-bottom:8px;
+}
+
+.vm-text{
+  font-size:16px;
+  line-height:1.6;
+  color:#555;
+  margin:0;
+}
+
+/* =====================================================
+   ANIMACIÓN VISIÓN / MISIÓN
+===================================================== */
+
+.vm-anim{
+  opacity: 0;
+  transform: translateY(40px) scale(.92);
+  filter: blur(6px);
+  transition:
+    opacity .9s ease,
+    transform .9s cubic-bezier(.22,.61,.36,1),
+    filter .7s ease;
+  will-change: transform, opacity;
+}
+
+/* cuando aparece */
+.vm-anim.show{
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* efecto hover elegante */
+.vm-card:hover .vm-img-side{
+  transform: scale(1.06);
+}
+
+/* ===== GALERIA ===== */
+.galeria-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+}
+
+.galeria-grid img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  border-radius:12px;
+  cursor:pointer;
+  transition:.4s ease;
+  box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.galeria-grid img:hover{
+  transform:scale(1.05);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.92);
+  justify-content:center;
+  align-items:center;
+  z-index:99999;
+}
+
+.lightbox.activo{
+  display:flex;
+}
+
+.lightbox img{
+  max-width:90%;
+  max-height:85%;
+  border-radius:12px;
+  animation:zoom .35s ease;
+}
+
+@keyframes zoom{
+  from{transform:scale(.7);opacity:0;}
+  to{transform:scale(1);opacity:1;}
+}
+
+.cerrar{
+  position:absolute;
+  top:25px;
+  right:35px;
+  font-size:42px;
+  color:#fff;
+  cursor:pointer;
+}
+
+.prev,.next{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:55px;
+  color:#fff;
+  cursor:pointer;
+  padding:15px;
+}
+
+.prev{left:25px;}
+.next{right:25px;}
+
+
+/* =====================================================
+   ANIMACIÓN SERVICIOS (CARDS)
+===================================================== */
+
+.service-anim {
+  opacity: 0;
+  transform: translateY(40px) scale(.95);
+  transition: 
+    opacity .8s ease,
+    transform .8s cubic-bezier(.22,.61,.36,1);
+  will-change: transform, opacity;
+}
+
+/* cuando aparece */
+.service-anim.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* hover elegante */
+.service-card {
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(0,0,0,.25);
+}
+
+/* animación imagen */
+.service-card img {
+  transition: transform .6s ease, filter .4s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.12);
+  filter: brightness(.92);
+}
+
+
+/* Botón outline mejorado */
+.btn-servicio-outline {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  font-weight: 600;
+  padding: 8px 26px;
+  border-radius: 25px;
+  text-transform: uppercase;
+  transition: all .3s ease;
+}
+
+/* Hover elegante */
+.btn-servicio-outline:hover {
+  background: var(--primary);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(163,46,46,.35);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Accesibilidad: redes sociales sin URL configurada (no son enlaces activos). */
+.social-unavailable { font-size:14px; display:flex; align-items:center; gap:6px; font-family:'Poppins',sans-serif; color:inherit; }
+.footer-social .social-icon-unavailable { width:38px; height:38px; display:flex; align-items:center; justify-content:center; border-radius:50%; background:#2b2b2b; color:#fff; opacity:.65; }
+.form-honeypot { position:absolute !important; left:-10000px !important; width:1px !important; height:1px !important; overflow:hidden !important; }
+
+/* =====================================================
+   CORRECCIÓN: EVITAR BARRA HORIZONTAL DEL SITIO
+   (el desplazamiento de carruseles internos se mantiene)
+===================================================== */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+body {
+  width: 100%;
+}
+
+
+
+
+/* =====================================================
+   SERVICIOS DESTACADOS: MISMA ANIMACIÓN QUE MARCAS
+===================================================== */
+.services-wrapper {
+  overflow: hidden;
+}
+.services-scroll {
+  display: flex !important;
+  align-items: stretch;
+  gap: 60px;
+  width: max-content;
+  overflow: visible !important;
+  padding: 10px 0;
+  animation: scroll-services 16s linear infinite;
+}
+.services-wrapper {
+  overflow: hidden !important;
+}
+.services-scroll .service-item {
+  flex: 0 0 300px;
+  width: 300px;
+}
+.services-scroll:hover {
+  animation-play-state: paused;
+}
+@keyframes scroll-services {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .services-scroll { animation: none; }
+}
+
+/* ===== GALERÍA CLASIFICADA POR SERVICIOS ===== */
+.galeria-categorias-nav a{
+  border-radius:22px;
+  font-weight:600;
+  padding:.45rem .8rem;
+  font-size:.82rem;
+}
+.galeria-categoria{scroll-margin-top:100px;}
+.galeria-categoria h3{font-size:1.45rem;}
+@media(max-width:576px){
+  .galeria-categoria h3{font-size:1.15rem;}
+  .galeria-categorias-nav a{font-size:.72rem;}
+}
